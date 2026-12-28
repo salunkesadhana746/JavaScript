@@ -64,6 +64,7 @@ function searchData() {
 
 }
 
+
 //click par search karne ke liye 
 document.getElementById("search").addEventListener("input", searchData);
 
