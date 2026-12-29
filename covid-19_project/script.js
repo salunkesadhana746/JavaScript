@@ -62,7 +62,7 @@ function searchData() {
     //datatable ko call liya hai jo state search kiya hai use dikhane ke liye 
     dataTable(stastData);
 
-}
+}             
 
 
 //click par search karne ke liye 
